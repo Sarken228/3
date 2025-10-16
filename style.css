@@ -1,0 +1,265 @@
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: url('фон.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 100%;
+  margin: 0 auto;
+  color: #c0392b;
+}
+
+header, footer {
+  background-color: #f8f0f5;
+  padding: 2% 0;
+}
+
+header {
+  border-bottom: 0.1% solid #ddd;
+  text-align: center;
+}
+
+header h1 {
+  color: #c0392b;
+  font-size: 2.5vw;
+}
+
+.logo img {
+  max-height: 20vh;
+  width: auto;
+  display: block;
+  margin: 0 auto 1%;
+}
+
+nav {
+  margin-top: 1%;
+}
+
+nav a {
+  margin: 0 1%;
+  color: #444;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1vw;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1526045431048-2d9a0c3d0652?auto=format&fit=crop&w=1350&q=80') 
+              no-repeat center center / cover;
+  color: #fff;
+  padding: 8% 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3vw;
+  margin-bottom: 2%;
+}
+
+.hero p {
+  font-size: 1.5vw;
+  margin-bottom: 3%;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #c0392b;
+  color: #fff;
+  padding: 1% 2.5%;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+  font-size: 1vw;
+}
+
+.btn:hover {
+  background-color: #a93226;
+}
+
+.catalog,
+.about,
+.delivery,
+.testimonials,
+.contacts {
+  padding: 5% 0;
+  background-color: #fafafa;
+}
+
+.catalog h2,
+.about h2,
+.delivery h2,
+.testimonials h2,
+.contacts h2 {
+  text-align: center;
+  margin-bottom: 3%;
+  color: #c0392b;
+  font-size: 2.5vw;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+  justify-content: center;
+}
+
+.product {
+  background-color: #fff;
+  border: 0.1vw solid #eee;
+  padding: 2%;
+  width: 25%;
+  min-width: 250px;
+  text-align: center;
+  border-radius: 1vw;
+  box-shadow: 0 0.3vw 0.5vw rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-2%);
+}
+
+.product img {
+  max-width: 100%;
+  border-radius: 1vw;
+  margin-bottom: 1.5%;
+}
+
+.product h3 {
+  font-size: 1.5vw;
+  margin-bottom: 1%;
+}
+
+.product span {
+  display: block;
+  margin: 1% 0;
+  font-weight: bold;
+  font-size: 1.2vw;
+}
+
+.about p,
+.delivery p,
+.contacts p {
+  max-width: 80%;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.2vw;
+  color: #555;
+}
+
+.testimonials .reviews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3%;
+  justify-content: center;
+  margin-top: 2%;
+}
+
+.review {
+  background-color: #fdf6f9;
+  border-left: 0.5vw solid #c0392b;
+  padding: 3%;
+  max-width: 35%;
+  font-style: italic;
+  border-radius: 1vw;
+  box-shadow: 0 0.5vw 1vw rgba(0,0,0,0.05);
+}
+
+.review span {
+  display: block;
+  margin-top: 1%;
+  font-weight: bold;
+  color: #333;
+  text-align: right;
+  font-size: 1vw;
+}
+
+.contact-form {
+  max-width: 70%;
+  margin: 3% auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2%;
+}
+
+.contact-form textarea {
+  padding: 2%;
+  border: 0.1vw solid #ddd;
+  border-radius: 1vw;
+  font-size: 1vw;
+  width: 100%;
+}
+
+.contact-form button {
+  align-self: flex-start;
+}
+
+footer {
+  text-align: center;
+  padding: 2% 0;
+  background-color: #f8f0f5;
+  margin-top: 5%;
+  font-size: 1vw;
+  color: #666;
+}
+
+.slider {
+  width: 80%;
+  max-width: 900px;
+  height: 400px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  background: url('фон.jpg') no-repeat center center / cover;
+}
+
+.slides {
+  display: flex;
+  height: 100%;
+  animation: slide 25s infinite;
+}
+
+.slide {
+  min-width: 100%;
+  transition: transform 1s ease;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(0.85);
+  border-radius: 15px;
+  transition: transform 1s ease;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+@keyframes slide {
+  0%, 16%   { transform: translateX(0); }
+  20%, 36%  { transform: translateX(-100%); }
+  40%, 56%  { transform: translateX(-200%); }
+  60%, 76%  { transform: translateX(-300%); }
+  80%, 100% { transform: translateX(-400%); }
+}
